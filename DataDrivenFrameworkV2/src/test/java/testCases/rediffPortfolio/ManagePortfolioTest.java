@@ -33,6 +33,7 @@ public class ManagePortfolioTest extends BaseTest{
         app.validateSelectedValueNotInDropdown(portfolioName, "portfolio_dropdown_id");
     }
     
+    @Test
     public void selectPortfolio() throws Exception { 
         String portfolioName = "Portfolio50";
         app.i("Selecting Portfolio :: " + portfolioName);
