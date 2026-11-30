@@ -21,6 +21,7 @@
             </class>
             <class name="testCases.rediffPortfolio.ManageStocksTest">
                 <methods>
+                    <include name="addStockTest"/>
                     <include name="verifyStockIsPresent"/>
                     <include name="modifyStock"/>
                     <include name="verifyStockIsPresent"/>

@@ -1,0 +1,38 @@
+{
+    "suitename" : "Stock Manage Test Suite"
+   ,"testcases" : [
+       {
+           "name": "Add Stock Test"
+           ,"parameternames": ["action"]
+           ,"executions": {
+                 "runmode": "Yes"
+                ,"executionname" : "Add Stocks in Portfolio"
+                ,"dataflag" : ""
+                ,"parametervalues": ["addStock"]
+                ,"methods" : ["doLogin" ,"selectPortfolio" ,"addStockTest" ,"verifyStockIsPresent" ,"verifyTransactionHistory" ]
+           }
+       }, 
+       {
+           "name": "Add Stock Test"
+           ,"parameternames": ["action"]
+           ,"executions": {
+                 "runmode": "Yes"
+                ,"executionname" : "Add Stocks in Portfolio"
+                ,"dataflag" : ""
+                ,"parametervalues": ["addStock"]
+                ,"methods" : ["doLogin" ,"selectPortfolio" ,"addStockTest" ,"verifyStockIsPresent" ,"verifyTransactionHistory" ]
+           }
+       }, 
+       {
+           "name": "Add Stock Test"
+           ,"parameternames": ["action"]
+           ,"executions": {
+                 "runmode": "Yes"
+                ,"executionname" : "Add Stocks in Portfolio"
+                ,"dataflag" : ""
+                ,"parametervalues": ["addStock"]
+                ,"methods" : ["doLogin" ,"selectPortfolio" ,"addStockTest" ,"verifyStockIsPresent" ,"verifyTransactionHistory" ]
+           }
+       }
+   ]
+}
