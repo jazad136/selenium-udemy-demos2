@@ -1,0 +1,29 @@
+{
+    "classdetails": [
+        {
+            "class" : "testCases.rediffPortfolio.ManageSessionTest"
+            ,"methods" : [
+                "doLogin"
+               ,"doLogout"
+            ]
+        }, { 
+            "class": "testCases.rediffPortfolio.ManagePortfolioTest"
+            ,"methods" : [
+                "createPortfolio"
+               ,"deletePortfolio"
+               ,"selectPortfolio"
+            ]
+        }, { 
+            "class" : "testCases.rediffPortfolio.ManageStocksTest"
+            ,"methods": [
+                "modifyStock"
+                ,"modifyStockQuantity"
+                ,"verifyTransactionHistory"
+                ,"addStockTest"
+                ,"verifyStockIsPresent"
+                ,"modifyStockTest"
+                ,"verifyStockQuantity"
+            ]
+        }
+    ]
+}

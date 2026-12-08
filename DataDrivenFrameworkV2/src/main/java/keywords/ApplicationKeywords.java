@@ -42,7 +42,7 @@ public class ApplicationKeywords extends ValidationKeywords {
         firstTD.click();
         // rediff specific
         // WebElement nextLineTD = driver.findElement(By.cssSelector("table#stock > tbody > tr:nth-child(" + rowNum + ") input.equityTransaction"));
-        driver.findElement(By.id("btnTransactionHistory"));
+        driver.findElement(By.id("btnTransactionHistory_id"));
     }
     public int getRowNumWithCellData(String locatorKey, String data) { 
         WebElement table = getElement(locatorKey);
@@ -73,5 +73,15 @@ public class ApplicationKeywords extends ValidationKeywords {
             driver.quit();
     }
 
-    
+    public void goToBuySell(String companyName) {
+        int rowNum = getRowNumWithCellData("stockTable_id", companyName);
+        if(rowNum == -1) 
+            logError("Stock not present in list");
+        
+        WebElement firstTD = driver.findElement(By.cssSelector(("table#stock > tbody > tr:nth-child(" + rowNum + ") >td:nth-child(1)")));
+        firstTD.click();
+        // rediff specific
+        // WebElement nextLineTD = driver.findElement(By.cssSelector("table#stock > tbody > tr:nth-child(" + rowNum + ") input.equityTransaction"));
+        driver.findElement(By.id("btnBuySell_id"));
+    }
 }

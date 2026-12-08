@@ -1,0 +1,20 @@
+{
+    "testcases" : [
+       {
+           "executions": [{
+                 "runmode": "Yes"
+                ,"executionname" : "Create Portfolio Method"
+                ,"dataflag" : ""
+                ,"methods" : ["createPortfolio"]
+           }]
+       }, 
+       {
+           "executions": [{
+                 "runmode": "No"
+                ,"executionname" : "Delete Portfolio Method"
+                ,"dataflag" : ""
+                ,"methods" : ["deletePortfolio"]
+           }]
+       }
+   ]
+}

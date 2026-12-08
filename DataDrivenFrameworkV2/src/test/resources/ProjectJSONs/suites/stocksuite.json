@@ -1,0 +1,33 @@
+{
+   "testcases" : [
+       {
+           "parameternames": ["action"]
+           ,"executions": [{
+                 "runmode": "No"
+                ,"executionname" : "Add Stocks in Portfolio"
+                ,"dataflag" : ""
+                ,"parametervalues": ["addStock"]
+                ,"methods" : ["doLogin" ,"selectPortfolio" ,"addStockTest" ,"verifyStockIsPresent" ,"verifyTransactionHistory" ]
+           }]
+       }, 
+       {
+           "name": "Sell Stock Test"
+           ,"parameternames": ["action"]
+           ,"executions": [{
+                 "runmode": "No"
+                ,"executionname" : "Sell Stocks in Portfolio"
+                ,"dataflag" : ""
+                ,"parametervalues": ["sellStock"]
+                ,"methods" : [
+                     "doLogin" 
+                    ,"selectPortfolio" 
+                    ,"verifyStockIsPresent" 
+                    ,"modifyStock" 
+                    ,"verifyStockIsPresent" 
+                    ,"verifyStockQuantity" 
+                    ,"verifyTransactionHistory" 
+                ]
+           }]
+       }
+   ]
+}
