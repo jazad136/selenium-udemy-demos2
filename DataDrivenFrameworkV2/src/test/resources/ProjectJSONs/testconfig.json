@@ -1,6 +1,6 @@
 {
     "browsers": ["chrome","firefox"]
-    ,"parallelsuites" : 1
+    ,"parallelsuites" : "1"
     ,"testsuites" : [
     {
         "name" : "Manage Portfolio Suite"
@@ -8,14 +8,14 @@
        ,"paralleltests": "No"
        ,"testdatajsonfile": ""
        ,"testdataxlsfile": ""
-       ,"suitefilename": ""
+       ,"suitefilename": "suites/portfoliosuite.json"
     }, {
         "name" : "Manage Stocks"
        ,"runmode" : "Yes"
        ,"paralleltests": "No"
        ,"testdatajsonfile": ""
        ,"testdataxlsfile": ""
-       ,"suitefilename": ""
+       ,"suitefilename": "suites/stocksuite.json"
     }
     ]
 }

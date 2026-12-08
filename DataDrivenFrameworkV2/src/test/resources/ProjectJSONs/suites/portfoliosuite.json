@@ -1,23 +1,20 @@
 {
-    "suitename" : "Portfolio Manage Test Suite"
-   ,"testcases" : [
+    "testcases" : [
        {
-           "name": "Create Portfolio Test"
-           ,"executions": {
+           "executions": [{
                  "runmode": "Yes"
                 ,"executionname" : "Create Portfolio Method"
                 ,"dataflag" : ""
                 ,"methods" : ["createPortfolio"]
-           }
+           }]
        }, 
        {
-           "name": "Delete Portfolio Test"
-           ,"executions": {
-                 "runmode": "Yes"
+           "executions": [{
+                 "runmode": "No"
                 ,"executionname" : "Delete Portfolio Method"
                 ,"dataflag" : ""
                 ,"methods" : ["deletePortfolio"]
-           }
+           }]
        }
    ]
 }
